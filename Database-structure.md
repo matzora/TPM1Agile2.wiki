@@ -1,15 +1,15 @@
-Welcome to the Database Structure Page
+# Welcome to the Database Structure Page
 
-Our database contains 3 tables:
+## Our database contains 3 tables:
 
-tp_user
+### tp_user
 id login password salt
 
-tp_video
+### tp_video
 id url model id_description
 
-tp_chat
+### tp_chat
 id id_user message created_at
 
-tp_description
+### tp_description
 id id_video author posted_at global_description
