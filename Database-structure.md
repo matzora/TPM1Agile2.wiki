@@ -1,6 +1,6 @@
 # Welcome to the Database Structure Page
 
-## Our database contains 3 tables:
+## Our database contains 4 tables:
 
 ### tp_user
 id login password salt
